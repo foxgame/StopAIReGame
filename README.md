@@ -19,6 +19,7 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 - **重点核查**　例如，发布者声称用 AI 重制了某款老游戏，并公开展示、提供下载或出售该作品。我们会对照原作，记录角色美术、场景、剧情文本、音乐或程序等内容的具体使用情况，并核实授权范围。
 - **判断依据**　使用 AI、玩法相似或画风接近，单独一项都不足以认定侵权。收录线索只表示有待核实。
+- **未授权同人作品、未授权二创**　标注“同人作品”或“二次创作”不能替代版权方授权。对审查范围内的作品，经人工核实确需授权却未获授权的，本项目同样按盗版行为处理。
 - **排除范围**　代码完全由人工编写的作品不在本项目审查范围内。对取得授权且在授权范围内发布的重制作品，我们不会发起投诉。
 
 ### 非营利学习项目的审查豁免
@@ -30,6 +31,23 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 - **变相捐赠**　以“赞助”“打赏”“请喝咖啡”等名义变相募集捐赠，通过关联账号代收款项，或将下载、入群、更新、提前体验等权益与捐赠挂钩。
 
 我们会人工核实相关行为和授权情况。对存在上述行为且未经授权或超出授权范围的 AI 重制作品，本项目内部按侵权行为处理，公开名单仍标注为“疑似侵权”。
+
+### 检测分级与通知
+
+检测系统将线索分为**高、中、低**三级。级别决定核查优先顺序，侵权判断由人工复核。
+
+| 检测级别 | 判断依据与处理方式 |
+| --- | --- |
+| **高** | 有可核对的原作比对材料和明确的发布或传播记录，且有具体证据指向未经授权使用。优先安排人工复核。 |
+| **中** | 已发现与原作相符的具体内容，但授权情况或传播证据仍待核实。补充证据后重新评级。 |
+| **低** | 仅有关键词、作品标签或风格相似等初步线索。保留待查，不触发通知。 |
+
+**仅当高级别线索经人工复核认定为侵权时，系统才会自动发出以下两项通知。**
+
+- **向版权方发送侵权报告**　报告汇总涉事方与该案相关的全部公开资料，包括公开账号及主页、作品发布记录、原始链接、时间、截图、公开推广及收费信息，并附原作比对材料和复核依据。已委托我们的版权方通过约定邮箱接收报告。即使版权方尚未授权我们代理，系统也会将报告发送至经核实的版权方官方公开邮箱。发送报告不代表获得代理权限，代为投诉仍需相关授权。
+- **同时提醒涉事方**　系统通过涉事方公开的联系渠道发送提醒，注明涉及的作品及复核方式。提醒内容为“请注意，我们已将该作品的公开发布和传播情况纳入持续监测。如已取得授权或对核查结果有异议，请联系我们申请复核。”
+
+完整报告仅发送给相关版权方。公开网页继续遵守下方隐私保护规则。
 
 ### 疑似侵权名单与隐私保护
 
@@ -74,6 +92,7 @@ StopAIReGame aims to curb the unauthorized use of AI to remake and distribute cl
 
 - **Priority leads.** For example, someone claims to have remade a classic game using AI and publicly showcases it, offers a download or puts it up for sale. We compare character art, environments, dialogue, music or code with the original and check what the creator has permission to use.
 - **Evidence.** AI use, similar gameplay or a familiar art style alone does not establish infringement. A recorded lead is pending review.
+- **Unauthorized fan works and derivative works.** Calling a work a fan creation or a derivative work does not replace permission from the rights holder. For works within our review scope, we treat such use as piracy if a reviewer confirms that permission was required and was not obtained.
 - **Exclusions.** Projects with entirely hand-written code fall outside our review. We do not file complaints against remakes released within the terms of a valid license.
 
 ### Exemption for noncommercial learning projects
@@ -85,6 +104,23 @@ StopAIReGame aims to curb the unauthorized use of AI to remake and distribute cl
 - **Disguised donations.** Soliciting contributions under labels such as “sponsorships,” “tips” or “buy me a coffee,” collecting payments through affiliated accounts, or tying downloads, group access, updates or early access to donations.
 
 If a reviewer verifies that an AI remake involves these practices and was made without permission or exceeds the scope of its license, we classify it internally as infringement. Public entries remain labeled as suspected infringements.
+
+### Detection levels and notifications
+
+The system assigns each lead a **high, medium or low** priority. The level determines review order. A human reviewer assesses whether infringement occurred.
+
+| Level | Evidence and next step |
+| --- | --- |
+| **High** | A verifiable comparison with the original, clear records of publication or distribution and specific evidence of unauthorized use. A reviewer examines the case as a priority. |
+| **Medium** | Specific material matches the original, but permissions or distribution records still need verification. We reassess the level as more evidence becomes available. |
+| **Low** | The lead rests on keywords, labels or stylistic similarities alone. We keep it for further review without sending notifications. |
+
+**The system automatically sends both notifications below only after a human reviewer confirms infringement in a high-priority case.**
+
+- **Report to the rights holder.** The report includes all publicly available information about the party relevant to the case, including public accounts and profiles, publication records, original links, dates, screenshots, promotions and pricing. It also includes comparisons with the original and the reasons for the finding. We use the agreed email address for rights holders who have authorized us to act. If a rights holder has not appointed us, the system still sends the report to their verified, publicly listed official email address. Sending a report does not grant us authority to file a complaint on their behalf. We still need their authorization to do so.
+- **Simultaneous notice to the party involved.** The system uses a publicly listed contact channel to identify the work and explain how to request a review. The notice reads, “Please be aware that we are now monitoring the public release and distribution of this work on an ongoing basis. If you have permission or dispute our findings, please contact us to request a review.”
+
+Only the relevant rights holder receives the full report. The public webpage remains subject to the privacy rules below.
 
 ### Public list of suspected infringements and privacy
 
@@ -122,6 +158,10 @@ Please keep identity documents, contracts and unreleased game assets out of publ
 <a name="business-inquiries"></a>
 
 ## 业务联系 / Business Inquiries
+
+> **防骗声明**　下列邮箱和 QQ 是本组织仅有的公开联系方式。任何人通过其他渠道以本组织名义联系他人，均视为欺诈行为。
+>
+> **Fraud warning.** The email address and QQ number below are our only official public contact channels. We consider any attempt to contact others on our behalf through any other channel to be fraud.
 
 - **邮箱 / Email**　[refox0@sina.com](mailto:refox0@sina.com)
 - **QQ**　55909028
