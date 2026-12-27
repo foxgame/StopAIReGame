@@ -9,7 +9,7 @@
 
 ## 简体中文
 
-StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行为。我们帮助原创团队和版权方发现疑似侵权内容、保存证据。取得书面授权后，我们可以代表版权方处理中国地区的平台侵权投诉。
+StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行为。我们帮助原创团队和版权方发现疑似侵权内容、保存证据。取得相关授权后，我们可以代表版权方处理中国地区的平台侵权投诉。
 
 > 项目目前处于规划阶段。本仓库仅说明工作规则，尚未发布自动化工具或配套技能。
 
@@ -37,9 +37,9 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 | 原作资料 | 游戏名称及别名、发行年份、版本、官方页面，以及便于比对的截图、视频或素材样本 |
 | 权属证明 | 能说明权利归属的登记材料、发行协议或授权链文件。代理人请一并说明代理权限 |
 | 已有线索 | 平台、发布账号、原始链接、发现日期、关键时间点和对应的原作内容 |
-| 书面授权 | 委托方与受托方、涉及的游戏及版本、中国地区的具体适用范围、目标平台、可代理事项、有效期及撤销方式 |
+| 相关授权 | 委托方与受托方、涉及的游戏及版本、中国地区的具体适用范围、目标平台、可代理事项、有效期及撤销方式 |
 
-**提交资料本身不构成代理授权。** 双方确认权属和书面授权后，我们才会在约定范围内代表版权方向平台提交投诉、补充证据、申请复核并反馈进展。授权到期或撤销后，我们会停止相应代理行为。和解、赔偿谈判及诉讼不包含在上述平台投诉委托中。
+**提交资料本身不构成代理授权。** 双方确认权属和相关授权后，我们才会在约定范围内代表版权方向平台提交投诉、补充证据、申请复核并反馈进展。授权到期或撤销后，我们会停止相应代理行为。和解、赔偿谈判及诉讼不包含在上述平台投诉委托中。
 
 请勿在公开 Issue 中上传身份证件、合同或未公开的游戏资源。初次核验时可遮盖与权属及授权无关的信息。
 
@@ -52,7 +52,7 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 ## English
 
-StopAIReGame aims to curb the unauthorized use of AI to remake and distribute classic games. We help creators and rights holders identify suspected infringements and preserve evidence. With written authorization, we can file and follow up on platform complaints on their behalf in China.
+StopAIReGame aims to curb the unauthorized use of AI to remake and distribute classic games. We help creators and rights holders identify suspected infringements and preserve evidence. With the relevant authorization, we can file and follow up on platform complaints on their behalf in China.
 
 > This project is in the planning stage. This repository describes the proposed process. No automation tools or companion skills have been released.
 
@@ -80,9 +80,9 @@ Rights holders and their authorized representatives can [contact us privately](#
 | Original game | Title and aliases, release year, edition, official page, and reference screenshots, footage or sample assets |
 | Proof of rights | Registration records, publishing agreements or a chain of licenses showing who holds the relevant rights. Representatives should include proof of their authority |
 | Existing leads | Platform, account, original URL, date observed, relevant timestamps and matching material from the original game |
-| Written authorization | Names of both parties, covered titles and versions, exact territory in China, platforms, permitted actions, term and revocation procedure |
+| Relevant authorization | Names of both parties, covered titles and versions, exact territory in China, platforms, permitted actions, term and revocation procedure |
 
-**Sending materials does not authorize us to act on your behalf.** Once both parties confirm the rights and written mandate, we can submit platform complaints, provide additional evidence, request reviews and report progress within the agreed scope. We stop acting when the mandate expires or is revoked. The mandate for platform complaints excludes settlements, compensation negotiations and litigation.
+**Sending materials does not authorize us to act on your behalf.** Once both parties confirm ownership and the relevant authorization, we can submit platform complaints, provide additional evidence, request reviews and report progress within the agreed scope. We stop acting when the authorization expires or is revoked. Authorization to handle platform complaints does not cover settlements, compensation negotiations or litigation.
 
 Please keep identity documents, contracts and unreleased game assets out of public issues. You may redact information unrelated to ownership or authority during initial review.
 
@@ -90,7 +90,7 @@ Please keep identity documents, contracts and unreleased game assets out of publ
 
 1. **Find and record leads.** The planned tools and companion skills will support scheduled and manual searches of public content on Bilibili, WeChat Channels and other selected platforms. Searches use configurable rules based on titles, aliases and keywords. We record URLs, screenshots and dates, and merge duplicates.
 2. **Review each case.** A reviewer compares the material with the original, checks the evidence for an AI remake and verifies permissions. We hold cases with insufficient evidence for further review without filing a complaint.
-3. **File and follow up.** For documented cases within our mandate, we use official reporting channels and check the status regularly. If the material remains online, we provide further evidence, request review or refile as platform rules permit. Follow-up continues until removal or case closure.
+3. **File and follow up.** For documented cases we are authorized to handle, we use official reporting channels and check the status regularly. If the material remains online, we provide further evidence, request review or refile as platform rules permit. Follow-up continues until removal or case closure.
 4. **Report the outcome.** We document the platform’s response, whether it removed the material and why the case was closed. We notify the rights holder and update the status of any public entry.
 
 ---
