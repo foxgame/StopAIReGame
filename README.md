@@ -19,6 +19,16 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 - **判断依据**　使用 AI、玩法相似或画风接近，单独一项都不足以认定侵权。收录线索只表示有待核实。
 - **排除范围**　代码完全由人工编写的作品不在本项目审查范围内。对取得授权且在授权范围内发布的重制作品，我们不会发起投诉。
 
+### 非营利学习项目的审查豁免
+
+**开源、仅供学习且不以营利为目的的项目不在审查范围内。** 我们根据项目实际的发布、推广和收款方式判断。只要有具体线索表明存在任何形式的变相引流或疑似牟利，即使游戏和源码都能免费获取，也不适用这项豁免。
+
+- **变相引流与私域群**　以获取源码、下载游戏或领取更新为由，引导用户添加私人账号、加入微信群或 QQ 群等私域群，或转往其他推广渠道。
+- **视频广告与授课**　利用重制演示或制作教程获取视频广告分成、植入商业广告、为收费课程招生，或通过授课、培训等方式牟利。
+- **变相捐赠**　以“赞助”“打赏”“请喝咖啡”等名义变相募集捐赠，通过关联账号代收款项，或将下载、入群、更新、提前体验等权益与捐赠挂钩。
+
+我们会人工核实相关行为和授权情况。对存在上述行为且未经授权或超出授权范围的 AI 重制作品，本项目内部按侵权行为处理，公开名单仍标注为“疑似侵权”。
+
 ### 疑似侵权名单与隐私保护
 
 我们会在公开网页上定期发布并更新**疑似侵权作品名单**，方便版权方查找与自己作品有关的线索。
@@ -61,6 +71,16 @@ StopAIReGame aims to curb the unauthorized use of AI to remake and distribute cl
 - **Priority leads.** For example, someone claims to have remade a classic game using AI and publicly showcases it, offers a download or puts it up for sale. We compare character art, environments, dialogue, music or code with the original and check what the creator has permission to use.
 - **Evidence.** AI use, similar gameplay or a familiar art style alone does not establish infringement. A recorded lead is pending review.
 - **Exclusions.** Projects with entirely hand-written code fall outside our review. We do not file complaints against remakes released within the terms of a valid license.
+
+### Exemption for noncommercial learning projects
+
+**Open-source projects created solely for learning and without a profit motive fall outside our review.** We look at how a project is distributed and promoted and how its creators collect payments. Specific indications of indirect promotion or suspected monetization remove this exemption, even if the game and source code are free.
+
+- **Indirect promotion and private groups.** Using access to source code, downloads or updates to steer users toward personal accounts, private WeChat or QQ groups, or other promotional channels.
+- **Video advertising and teaching.** Using remake demos or tutorials to earn video ad revenue, feature paid promotions, recruit students for paid courses or profit from teaching and training.
+- **Disguised donations.** Soliciting contributions under labels such as “sponsorships,” “tips” or “buy me a coffee,” collecting payments through affiliated accounts, or tying downloads, group access, updates or early access to donations.
+
+If a reviewer verifies that an AI remake involves these practices and was made without permission or exceeds the scope of its license, we classify it internally as infringement. Public entries remain labeled as suspected infringements.
 
 ### Public list of suspected infringements and privacy
 
