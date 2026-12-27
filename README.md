@@ -53,7 +53,7 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 ### 监管名单与隐私保护
 
-目前仅对《重装机兵》《吞食天地》《三国志英杰传》三款游戏及相关版本开展采集测试。[第一批监管脱敏名单](public/watchlist-001.md)按发布者自述、相关动态和待复核线索分组。收录不代表已认定侵权。
+目前仅对《重装机兵》《吞食天地》《三国志英杰传》三款游戏及相关版本开展采集测试。[第一批监管脱敏名单](public/watchlist-001.md)按原作系列排列，关联投稿相邻展示，每条保留独立编号和核查状态。收录不代表已认定侵权。
 
 原作名完整显示，作品标题仅保留部分文字。发布者昵称最多保留首尾各一个字符，其余用 `*` 代替。我们不公开账号 ID、原始链接或截图。
 
@@ -134,7 +134,7 @@ Only the relevant rights holder receives the full report. The public webpage rem
 
 ### Watchlist and privacy
 
-We are testing collection for three games and related versions only. The [first redacted watchlist](public/watchlist-001.md) groups leads by self-reported AI remakes, related activity and items awaiting review. Inclusion does not establish infringement.
+We are testing collection for three games and related versions only. The [first redacted watchlist](public/watchlist-001.md) groups leads by game series and places related posts together. Each entry retains its reference number and review status. Inclusion does not establish infringement.
 
 We show the original game title in full, a few characters of each submission title and at most the first and last characters of each publisher’s display name. Each `*` replaces one character. We withhold account IDs, source links and screenshots.
 
