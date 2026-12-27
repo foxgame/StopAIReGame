@@ -40,7 +40,7 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 ### 版权方如何委托我们
 
-版权方或其授权代表可[私下联系我们](#business-inquiries)。首次联系只需提供**游戏名称、所代表的权利方、联系方式和希望我们协助的事项**。如已发现疑似侵权内容，请附上链接。即使暂无线索，也可以提供原作资料，委托我们关注指定平台。
+版权方或其授权代表可[联系我们](#business-inquiries)。首次联系只需提供**游戏名称、所代表的权利方、联系方式和希望我们协助的事项**。如已发现疑似侵权内容，请附上链接。即使暂无线索，也可以提供原作资料，委托我们关注指定平台。
 
 | 材料 | 建议提供的内容 |
 | --- | --- |
@@ -93,7 +93,7 @@ We will regularly publish and update a **list of works under review for possible
 
 ### How to authorize us to act for you
 
-Rights holders and their authorized representatives can [contact us privately](#business-inquiries). To start, tell us **the game title, who you represent, how to reach you and what help you need**. Include a link if you have one. You can also share reference material and request monitoring of specific platforms before you have identified a particular case.
+Rights holders and their authorized representatives can [contact us](#business-inquiries). To start, tell us **the game title, who you represent, how to reach you and what help you need**. Include a link if you have one. You can also share reference material and request monitoring of specific platforms before you have identified a particular case.
 
 | Material | What to include |
 | --- | --- |
