@@ -9,6 +9,8 @@
 
 ## 简体中文
 
+**StopAIReGame 是一个非营利项目。** 作为第三方组织，我们将始终保持中立，以事实和证据为依据，对各方一视同仁。欢迎任何个人或组织核查我们的规则、审查过程和处理结果是否公平。
+
 StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行为。我们帮助原创团队和版权方发现疑似侵权内容、保存证据。取得相关授权后，我们可以代表版权方处理中国地区的平台侵权投诉。
 
 > 项目目前处于开发阶段。本仓库仅说明工作规则，尚未发布自动化工具或配套技能。
@@ -61,6 +63,8 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 4. **反馈与结案**　记录平台回复、下架情况和结案原因，向委托方反馈结果。对已公开的条目同步更新状态。
 
 ## English
+
+**StopAIReGame is a nonprofit project.** As a third-party organization, we will always remain neutral, base our decisions on evidence and apply the same standards to everyone. We invite all individuals and organizations to assess the fairness of our rules, review process and decisions.
 
 StopAIReGame aims to curb the unauthorized use of AI to remake and distribute classic games. We help creators and rights holders identify suspected infringements and preserve evidence. With the relevant authorization, we can file and follow up on platform complaints on their behalf in China.
 
