@@ -125,3 +125,25 @@ Please keep identity documents, contracts and unreleased game assets out of publ
 
 - **邮箱 / Email**　[refox0@sina.com](mailto:refox0@sina.com)
 - **QQ**　55909028
+
+---
+
+## 关于我
+
+说来惭愧，十年前我也做过盗版重制。那时候，我先用 IDA 反汇编原游戏，再一行一行地手搓代码……
+
+如今，人人都能用 AI 创作。我自己走过那条路，知道盗版会给创作者带来怎样的伤害，也知道盗版商的痛点在哪儿。这两件事，恐怕没几个人比我更清楚。
+
+所以，我决定成立 StopAIReGame 这个第三方组织。既然有人用 AI 批量做盗版重制，我就用 AI 来遏制这种滥用。
+
+**用魔法打败魔法。**
+
+## About Me
+
+I’m ashamed to admit it, but ten years ago I worked on an unauthorized game remake myself. Back then, I used IDA to disassemble the original game and wrote the code for the remake by hand, line by line…
+
+Today, anyone can create with AI. Having been on the other side, I suspect few people know better than I do how piracy hurts creators or where those who profit from it are most vulnerable.
+
+That’s why I decided to start StopAIReGame as a third-party organization. If people can use AI to churn out unauthorized game remakes, I can use AI to curb that abuse.
+
+**Fight magic with magic.**
