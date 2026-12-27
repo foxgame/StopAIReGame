@@ -13,7 +13,9 @@
 
 StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行为。我们帮助原创团队和版权方发现疑似侵权内容、保存证据。取得相关授权后，我们可以代表版权方处理中国地区的平台侵权投诉。
 
-> 项目目前处于开发阶段。本仓库仅说明工作规则，尚未发布自动化工具或配套技能。
+**[查看第一批监管脱敏名单](public/watchlist-001.md)**　2026 年 12 月 27 日更新，共 19 条线索。
+
+> 项目仍在开发中，自动化工具和配套技能尚未发布。
 
 ### 哪些线索值得核查
 
@@ -49,7 +51,13 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 完整报告仅发送给相关版权方。公开网页继续遵守下方隐私保护规则。
 
-### 疑似侵权名单与隐私保护
+### 监管名单与隐私保护
+
+目前仅对《重装机兵》《吞食天地》《三国志英杰传》三款游戏及相关版本开展采集测试。[第一批监管脱敏名单](public/watchlist-001.md)按发布者自述、相关动态和待复核线索分组。收录不代表已认定侵权。
+
+原作名完整显示，作品标题仅保留部分文字。发布者昵称最多保留首尾各一个字符，其余用 `*` 代替。我们不公开账号 ID、原始链接或截图。
+
+### 疑似侵权作品名单
 
 我们会在公开网页上定期发布并更新**疑似侵权作品名单**，方便版权方查找与自己作品有关的线索。
 
@@ -86,7 +94,9 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 StopAIReGame aims to curb the unauthorized use of AI to remake and distribute classic games. We help creators and rights holders identify suspected infringements and preserve evidence. With the relevant authorization, we can file and follow up on platform complaints on their behalf in China.
 
-> This project is currently in development. This repository describes the proposed process. No automation tools or companion skills have been released.
+**[View the first redacted watchlist](public/watchlist-001.md)** · 19 leads · Updated December 27, 2026.
+
+> The project is in development. No automation tools or companion skills have been released.
 
 ### What we review
 
@@ -122,7 +132,13 @@ The system assigns each lead a **high, medium or low** priority. The level deter
 
 Only the relevant rights holder receives the full report. The public webpage remains subject to the privacy rules below.
 
-### Public list of suspected infringements and privacy
+### Watchlist and privacy
+
+We are testing collection for three games and related versions only. The [first redacted watchlist](public/watchlist-001.md) groups leads by self-reported AI remakes, related activity and items awaiting review. Inclusion does not establish infringement.
+
+We show the original game title in full, a few characters of each submission title and at most the first and last characters of each publisher’s display name. Each `*` replaces one character. We withhold account IDs, source links and screenshots.
+
+### Public list of suspected infringements
 
 We will regularly publish and update a **list of works under review for possible infringement** on a public webpage so rights holders can find cases involving their games.
 
