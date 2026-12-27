@@ -5,8 +5,6 @@
 **抵制未经授权的 AI 重制，保护经典游戏。**  
 **Protect classic games from unauthorized AI remakes.**
 
-**邮箱 / Email**　[refox0@sina.com](mailto:refox0@sina.com)　·　**QQ**　55909028
-
 <a name="zh-cn"></a>
 
 ## 简体中文
@@ -27,12 +25,12 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 - **公开条件**　仅在人工复核后，有具体材料可供比对且仍存在授权疑问时，才将作品列入名单。每条记录都标明核查状态。列入名单不代表已认定侵权。
 - **公开内容**　按作品列出条目编号、涉及的原作、发布平台、疑似使用的内容、核查状态和更新日期。网页不公开发布者的姓名、账号、联系方式、住址等个人信息，也不展示可识别个人的原始链接或未脱敏截图。
-- **版权方查询**　请将条目编号、游戏名称及权属或代理证明发送至 [refox0@sina.com](mailto:refox0@sina.com)，或联系 QQ **55909028**。核实身份、权属和用途后，我们会私下提供与该作品有关且可披露的原始链接、比对材料和处理进度，并遮盖无关个人信息。
+- **版权方查询**　请通过[文末的联系方式](#business-inquiries)提交条目编号、游戏名称及权属或代理证明。核实身份、权属和用途后，我们会私下提供与该作品有关且可披露的原始链接、比对材料和处理进度，并遮盖无关个人信息。
 - **异议与更正**　创作者可通过同一渠道提交条目编号或原始链接及相关说明。复核期间，我们会暂时隐藏争议条目并暂停后续投诉。确认误收或授权有效后，我们会移除条目、更正记录并撤回误发的投诉。
 
 ### 版权方如何委托我们
 
-版权方或其授权代表可通过上方邮箱或 QQ 私下联系我们。首次联系只需提供**游戏名称、所代表的权利方、联系方式和希望我们协助的事项**。如已发现疑似侵权内容，请附上链接。即使暂无线索，也可以提供原作资料，委托我们关注指定平台。
+版权方或其授权代表可[私下联系我们](#business-inquiries)。首次联系只需提供**游戏名称、所代表的权利方、联系方式和希望我们协助的事项**。如已发现疑似侵权内容，请附上链接。即使暂无线索，也可以提供原作资料，委托我们关注指定平台。
 
 | 材料 | 建议提供的内容 |
 | --- | --- |
@@ -70,12 +68,12 @@ We will regularly publish and update a **list of works under review for possible
 
 - **When we list a work.** A reviewer must identify specific material that can be compared with the original and an unresolved question about permission. Each entry shows its review status. Inclusion does not establish infringement.
 - **What the public sees.** Each entry lists a reference number, the original game, the platform, the material in question, the review status and the last update date. We omit personal information such as names, account handles, contact details and addresses. We also withhold identifying links and unredacted screenshots.
-- **How rights holders can request details.** Send the reference number, game title and proof of ownership or authority to [refox0@sina.com](mailto:refox0@sina.com) or QQ **55909028**. After verifying your identity, rights and purpose, we can privately share relevant source links, comparison materials and case updates where permitted. We redact unrelated personal information.
+- **How rights holders can request details.** [Contact us](#business-inquiries) with the reference number, game title and proof of ownership or authority. After verifying your identity, rights and purpose, we can privately share relevant source links, comparison materials and case updates where permitted. We redact unrelated personal information.
 - **Disputes and corrections.** Creators can use the same channels to send an entry number or original URL and explain their concerns. We temporarily hide the disputed entry and pause further complaints during review. If we confirm an error or a valid authorization, we remove the entry, correct our records and withdraw any complaints filed in error.
 
 ### How to authorize us to act for you
 
-Rights holders and their authorized representatives can contact us privately by [email](mailto:refox0@sina.com) or QQ (55909028). To start, tell us **the game title, who you represent, how to reach you and what help you need**. Include a link if you have one. You can also share reference material and request monitoring of specific platforms before you have identified a particular case.
+Rights holders and their authorized representatives can [contact us privately](#business-inquiries). To start, tell us **the game title, who you represent, how to reach you and what help you need**. Include a link if you have one. You can also share reference material and request monitoring of specific platforms before you have identified a particular case.
 
 | Material | What to include |
 | --- | --- |
@@ -94,3 +92,12 @@ Please keep identity documents, contracts and unreleased game assets out of publ
 2. **Review each case.** A reviewer compares the material with the original, checks the evidence for an AI remake and verifies permissions. We hold cases with insufficient evidence for further review without filing a complaint.
 3. **File and follow up.** For documented cases within our mandate, we use official reporting channels and check the status regularly. If the material remains online, we provide further evidence, request review or refile as platform rules permit. Follow-up continues until removal or case closure.
 4. **Report the outcome.** We document the platform’s response, whether it removed the material and why the case was closed. We notify the rights holder and update the status of any public entry.
+
+---
+
+<a name="business-inquiries"></a>
+
+## 业务联系 / Business Inquiries
+
+- **邮箱 / Email**　[refox0@sina.com](mailto:refox0@sina.com)
+- **QQ**　55909028
