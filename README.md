@@ -75,7 +75,7 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 ### 从发现线索到结案
 
-1. **发现与收录**　计划通过工具和配套技能，按游戏名、别名及关键词等规则，定时自动搜索或手动检索哔哩哔哩（B 站）、微信视频号等平台的公开内容。保存原始链接、截图和时间记录，合并重复线索。
+1. **发现与收录**　计划通过工具和配套技能，按游戏名、别名及关键词等规则，定时自动搜索或手动检索哔哩哔哩（B 站）、微信视频号等平台的公开内容。采集时，系统会保存从页首到页尾的完整网页截图，并将原始链接、页面标题和采集时间一并归档，作为核查证据。涉及视频时，还会保存关键画面及对应时间点。合并重复线索时，保留每次采集的记录。
 2. **人工核验**　逐项比对原作，核实 AI 重制的依据及授权情况。证据不足的线索保留待查，不发起投诉。
 3. **投诉与跟进**　对证据充分且在委托范围内的案件，通过平台正式渠道投诉，定期查看处理结果。内容仍在线时，按平台规则补证、申请复核或再次投诉，持续跟进至内容下架或案件结案。
 4. **反馈与结案**　记录平台回复、下架情况和结案原因，向委托方反馈结果。对已公开的条目同步更新状态。
@@ -148,7 +148,7 @@ Please keep identity documents, contracts and unreleased game assets out of publ
 
 ### From discovery to resolution
 
-1. **Find and record leads.** The planned tools and companion skills will support scheduled and manual searches of public content on Bilibili, WeChat Channels and other selected platforms. Searches use configurable rules based on titles, aliases and keywords. We record URLs, screenshots and dates, and merge duplicates.
+1. **Find and record leads.** The planned tools and companion skills will support scheduled and manual searches of public content on Bilibili, WeChat Channels and other selected platforms. Searches use configurable rules based on titles, aliases and keywords. The system will capture full-page screenshots from top to bottom and archive them as evidence with the original URL, page title and capture time. For videos, it will also save key frames with their timestamps. Merging duplicate leads will preserve each capture record.
 2. **Review each case.** A reviewer compares the material with the original, checks the evidence for an AI remake and verifies permissions. We hold cases with insufficient evidence for further review without filing a complaint.
 3. **File and follow up.** For documented cases we are authorized to handle, we use official reporting channels and check the status regularly. If the material remains online, we provide further evidence, request review or refile as platform rules permit. Follow-up continues until removal or case closure.
 4. **Report the outcome.** We document the platform’s response, whether it removed the material and why the case was closed. We notify the rights holder and update the status of any public entry.
