@@ -15,7 +15,15 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 
 **[查看第一批监管脱敏名单](public/watchlist-001.md)**　2026 年 12 月 27 日更新，共 19 条线索。
 
+[SRG 项目保护协议](agreements/SRG-1.0.md) · [平台投诉代办协议](agreements/StopAIReGame-Agency-1.0.md) · [采用指南与许可对照](agreements/README.md)
+
 > 项目仍在开发中，自动化工具和配套技能尚未发布。
+
+### SRG 项目保护协议
+
+[SRG 1.0](agreements/SRG-1.0.md) 供权利人自行声明采用，无需公开源码。仅开发商和开发商明确授权的组织可以在权限内反编译、重制或修改项目。开发商可以使用 AI，授权组织还须取得明确的 AI 使用授权。
+
+SRG 是自定义限制性协议。开源项目可保留原许可证，由有权许可的开发者[单独约定 AI 训练条件](agreements/README.md#training)。已有许可及法定权利仍然适用。
 
 ### 哪些线索值得核查
 
@@ -77,7 +85,9 @@ StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行
 | 已有线索 | 平台、发布账号、原始链接、发现日期、关键时间点和对应的原作内容 |
 | 相关授权 | 委托方与受托方、涉及的游戏及版本、中国地区的具体适用范围、目标平台、可代理事项、有效期及撤销方式 |
 
-**提交资料本身不构成代理授权。** 双方确认权属和相关授权后，我们才会在约定范围内代表版权方向平台提交投诉、补充证据、申请复核并反馈进展。授权到期或撤销后，我们会停止相应代理行为。和解、赔偿谈判及诉讼不包含在上述平台投诉委托中。
+**单独采用 SRG 或提交资料均不授予代理权。** 需要代办时，权利人须另行明确声明采用[《StopAIReGame 平台投诉代办协议 1.0》](agreements/StopAIReGame-Agency-1.0.md)。双方确认权属、受托主体、权限和期限并由我们接受后，方可代办约定范围内的平台投诉、补证、复核、更正和撤回。
+
+授权到期或撤销后，我们会停止相应代理行为。代办不包括诉讼、仲裁、行政执法申请、索赔、和解或其他法律程序。
 
 请勿在公开 Issue 中上传身份证件、合同或未公开的游戏资源。初次核验时可遮盖与权属及授权无关的信息。
 
@@ -96,7 +106,15 @@ StopAIReGame aims to curb the unauthorized use of AI to remake and distribute cl
 
 **[View the first redacted watchlist](public/watchlist-001.md)** · 19 leads · Updated December 27, 2026.
 
+[SRG Project Protection Agreement](agreements/SRG-1.0.md#english) · [Platform Complaint Agency Agreement](agreements/StopAIReGame-Agency-1.0.md#english) · [Adoption guide](agreements/README.md#english)
+
 > The project is in development. No automation tools or companion skills have been released.
+
+### SRG Project Protection Agreement
+
+Rights holders may adopt [SRG 1.0](agreements/SRG-1.0.md#english) without releasing source code. Only developers and organizations they expressly authorize may decompile, remake or modify a covered project within their authority. Developers may use AI. Authorized organizations also need explicit permission to use AI.
+
+SRG is a custom restrictive agreement. Developers of open-source projects can retain their licenses and [state AI training terms separately](agreements/README.md#english) within their authority. Existing licenses and statutory rights still apply.
 
 ### What we review
 
@@ -158,7 +176,9 @@ Rights holders and their authorized representatives can [contact us](#business-i
 | Existing leads | Platform, account, original URL, date observed, relevant timestamps and matching material from the original game |
 | Relevant authorization | Names of both parties, covered titles and versions, exact territory in China, platforms, permitted actions, term and revocation procedure |
 
-**Sending materials does not authorize us to act on your behalf.** Once both parties confirm ownership and the relevant authorization, we can submit platform complaints, provide additional evidence, request reviews and report progress within the agreed scope. We stop acting when the authorization expires or is revoked. Authorization to handle platform complaints does not cover settlements, compensation negotiations or litigation.
+**Neither adopting SRG alone nor sending materials grants us authority to act.** Rights holders requesting representation must separately and expressly adopt the [StopAIReGame Platform Complaint Agency Agreement 1.0](agreements/StopAIReGame-Agency-1.0.md#english). Once both parties verify ownership, the agent's identity, scope and term, and we accept, we may file platform complaints, supply evidence, request internal review and correct or withdraw complaints within the agreed scope.
+
+We stop acting when authority expires or is revoked. The appointment excludes litigation, arbitration, administrative enforcement, claims for compensation, settlements and other legal proceedings.
 
 Please keep identity documents, contracts and unreleased game assets out of public issues. You may redact information unrelated to ownership or authority during initial review.
 
