@@ -6,7 +6,7 @@
 
 | 你的目的 | 选择 | 采用方式 |
 | --- | --- | --- |
-| 保护游戏、软件或素材，保留反编译、重制和修改权限 | [SRG 1.0 项目保护协议](SRG-1.0.md) | 在自己的项目中使用协议页的采用声明并附全文或版本链接，可只发行成品 |
+| 防止他人未经授权使用 AI 反编译、重制或修改你的项目 | [SRG 1.0 项目保护协议](SRG-1.0.md) | 在自己的项目中使用协议页的采用声明并附全文或版本链接，可只发行成品 |
 | 已有开源许可，想明确 AI 训练意愿 | [独立 AI 训练声明](#training) | 按代码、数据和素材分开写，先核对已有许可 |
 | 委托 StopAIReGame 跟进平台投诉 | [平台投诉代办协议 1.0](StopAIReGame-Agency-1.0.md) | **另行明确声明采用**，双方私下核验权限与期限，受托方确认接受后办理 |
 
@@ -82,7 +82,7 @@ AI 模型训练、继续训练或微调，须事先取得开发者的明确授�
 
 ## Adoption guide
 
-- **Project protection.** The [SRG 1.0 Project Protection Agreement](SRG-1.0.md#english) can cover a closed-source release. Only the developer and expressly authorized organizations may decompile, remake or modify covered material. The developer may use AI. An authorized organization needs explicit AI permission as well.
+- **Prevent unauthorized AI-assisted decompilation, remakes and modifications.** The [SRG 1.0 Project Protection Agreement](SRG-1.0.md#english) can cover a closed-source release. Only the developer and expressly authorized organizations may decompile, remake or modify covered material. The developer may use AI. An authorized organization needs explicit AI permission as well.
 - **AI training.** Developers can state their training policy independently, including for an open-source project. Specify the files, versions and rights covered. Existing licenses and statutory rights still apply. Where those rights already allow a use, a later notice may express a preference without imposing an enforceable ban. Restrictions on modifications are incompatible with the [Open Source Definition](https://opensource.org/osd).
 - **Platform complaints.** Only separate, express adoption of the [StopAIReGame Platform Complaint Agency Agreement 1.0](StopAIReGame-Agency-1.0.md#english) grants authority. Verify the actual parties and scope privately before the agent accepts and acts. The appointment excludes litigation and other legal proceedings.
 
