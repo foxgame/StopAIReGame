@@ -13,7 +13,8 @@
 
 StopAIReGame 旨在遏制未经授权使用 AI 重制和传播经典游戏的行为。我们帮助原创团队和版权方发现疑似侵权内容、保存证据。取得相关授权后，我们可以代表版权方处理中国地区的平台侵权投诉。
 
-**[查看第一批监管脱敏名单](public/watchlist-001.md)**　2026 年 12 月 27 日更新，共 19 条线索。
+**[查看第一批监管脱敏名单](public/watchlist-001.md)**　2026 年 12 月 27 日更新，共 19 条线索，目前已经采集上千条记录链。
+
 
 [SRG 项目保护协议](agreements/SRG-1.0.md) · [平台投诉代办协议](agreements/StopAIReGame-Agency-1.0.md) · [采用指南与许可对照](agreements/README.md)
 
